@@ -1,0 +1,13 @@
+size,mask_type,foreground_density,algorithm,repeats,median_runtime_ms,median_peak_memory_kb
+64,sparse,0.1,DSU,5,4.172,273.4
+64,sparse,0.1,Flood Fill,5,1.978,36.5
+64,dense,0.7,DSU,5,17.515,184.5
+64,dense,0.7,Flood Fill,5,4.428,34.7
+128,sparse,0.1,DSU,5,15.914,1139.2
+128,sparse,0.1,Flood Fill,5,6.729,167.2
+128,dense,0.7,DSU,5,74.093,760.4
+128,dense,0.7,Flood Fill,5,17.821,134.5
+256,sparse,0.1,DSU,5,62.092,4605.5
+256,sparse,0.1,Flood Fill,5,25.678,682.3
+256,dense,0.7,DSU,5,301.023,3064.3
+256,dense,0.7,Flood Fill,5,73.965,534.5
